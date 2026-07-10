@@ -25,7 +25,7 @@ print(freq)
 
 '''
 student = {
-    "Name":"Megha",
+    "Name":"Manish",
     "RollNo":8
 }   
 
@@ -68,16 +68,7 @@ print the pairs before deleting
 addon: make the employee a nested dict 
 with multiple employees
 now print key values using looping 
-'''
-# employee={"Name":"Meghana","emp_id":234}
-# employee.update({"Branch":"cse","Phno":9123456789})
-# for key,value in employee.items():
-#     print(key,value)
-# emp=employee.copy()
-# print(emp)
-# employee.popitem()
-# print(employee)
-'''
+
 Problem-2:
 Group anagram:
 input:["eat","tea","tan"
@@ -88,19 +79,18 @@ output:[[eat,tea,ate],[tan,nat],[bat]]
 words = ["eat","tea","tan,"ate","nat","bat"]
 
 groups = {[aet:eat,tea,ate],[ant:tan,nat],[abt:bat]}
-words=["eat","tea","tan","ate","nat","bat"]
-dict={}
+
 for word in words:      #bat -> abt
     key = "".join(sorted(word))
     
     if key in groups:
-        dict[key].append(word)
+        groups[key].append(word)
         
     else:
     #creates a list 
-        dict[key] = [word]    
+        group[key] = [word]    
         
-print(list(dict.values()))        
+print(list(groups.values()))        
 
 
 Problem:

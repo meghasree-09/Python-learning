@@ -47,8 +47,8 @@ student = {
 print(student)
 
 #2nd method -->dict()
-student1 = dict(name = "megha",
-               age = 20,Branch = "CSE")
+student1 = dict(name = "Ramya",
+               age = 21,Branch = "CSE")
 
 print(student1)
 
@@ -180,11 +180,11 @@ list --- no
 dictionary -->
 
 student ={
-    1:"Meghana",
+    1:"Manish",
     "Roll":08,
     (1,2):"tuple"
     [1,2,3]:"List" #Mutable 
-    {"Name":"Meghana"}:"Hello" #Cant use bcz it is both mutable and immutable
+    {"Name":"Manish}:"Hello" #Cant use 
     
     
 }
